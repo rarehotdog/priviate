@@ -23,6 +23,7 @@
 ## Fallback Paths
 1. If Codespaces is not available: use `github.dev` (`.` key on repo page).
 2. If GitHub access is blocked: use `git bundle` transfer.
+   - Create bundle: `bash scripts/git/export-bundle.sh`
 
 ## Security Rules
 1. Never commit `.env` or API keys.
