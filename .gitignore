@@ -1,0 +1,39 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets/env
+.env
+.env.*
+!.env.example
+
+# JavaScript/Node
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Logs/temp
+*.log
+*.tmp
+tmp/
+
+# Local tool state
+Claude Code/
+
+# Nested repository (managed separately)
+STAR OFFICE/

@@ -1,0 +1,13 @@
+{
+  "name": "ai-workspace",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "files.autoSave": "onFocusChange",
+        "editor.formatOnSave": false
+      }
+    }
+  },
+  "postCreateCommand": "git config --global pull.rebase false"
+}
